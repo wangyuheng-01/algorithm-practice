@@ -1,22 +1,19 @@
-# Python 常用算法练习
+# Python Algorithm Practice
 
-日常刷题总结，包含常见面试算法题 Python 实现。
+Daily algorithm practice in Python.
 
-## 题目列表
+## Problems
 
-| 题目 | 难度 | 分类 |
-|------|:----:|:----:|
-| [两数之和](./两数之和.py) | ⭐ | 哈希表 |
-| [有效的括号](./有效的括号.py) | ⭐ | 栈 |
-| [反转链表](./反转链表.py) | ⭐⭐ | 链表 |
-| [二分查找](./二分查找.py) | ⭐ | 二分 |
-| [冒泡排序](./冒泡排序.py) | ⭐ | 排序 |
-| [回文字符串](./回文字符串.py) | ⭐ | 字符串 |
-| [删除排序数组重复项](./删除重复项.py) | ⭐ | 双指针 |
-| [最大子数组和](./最大子数组和.py) | ⭐⭐ | 动态规划 |
+| Problem | Difficulty | Category |
+|---------|:----------:|:--------:|
+| [Two Sum](./two_sum.py) | Easy | Hash Table |
+| [Valid Parentheses](./valid_parentheses.py) | Easy | Stack |
+| [Binary Search](./binary_search.py) | Easy | Binary Search |
 
-## 快速使用
+## Usage
 
 ```bash
-python 两数之和.py
+python two_sum.py
+python binary_search.py
+python valid_parentheses.py
 ```
